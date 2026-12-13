@@ -73,7 +73,12 @@ Plik `hf-vision/chest-xray-pneumonia`: 5 216 obrazów treningowych (1 341 bez zm
 
 Wykrywanie cyberprzemocy w tweetach (CBD z benchmarku KLEJ, zadanie 6 konkursu PolEval 2019). Plik `allegro/klej-cbd`: 10 041 tweetów treningowych, z czego 851 (8,5%) oznaczono jako szkodliwe, i 1 000 testowych (134 szkodliwe). Brak gotowej walidacji. Licencja według strony KLEJ: BSD 3-Clause. Źródło: Ptaszynski, Pieciukiewicz, Dybała, "Results of the PolEval 2019 Shared Task 6", 2019. Silnie niezrównoważone klasy wymuszają przemyślany wybór metryki i progu decyzyjnego. Teksty zawierają wulgaryzmy i obraźliwe treści.
 
-Ocena recenzji produktu (Allegro Reviews z benchmarku KLEJ). Plik `allegro/klej-allegro-reviews`: 9 577 recenzji treningowych, 1 002 walidacyjne i 1 006 testowych z oceną od 1 do 5 gwiazdek (najczęściej 5). Licencja według strony KLEJ: CC BY-SA 4.0. Źródło: Rybak i in., "KLEJ: Comprehensive Benchmark for Polish Language Understanding", ACL 2020. Problem można ująć jako klasyfikację albo regresję. Pomyłka o jedną gwiazdkę jest mniej poważna niż o cztery, a metryka powinna to uwzględniać (benchmark KLEJ używa ważonego średniego błędu bezwzględnego).
+> [!WARNING]
+> **ZAREZERWOWANE**
+>
+> **Ocena recenzji produktu (Allegro Reviews z benchmarku KLEJ).**
+
+Plik `allegro/klej-allegro-reviews`: 9 577 recenzji treningowych, 1 002 walidacyjne i 1 006 testowych z oceną od 1 do 5 gwiazdek (najczęściej 5). Licencja według strony KLEJ: CC BY-SA 4.0. Źródło: Rybak i in., "KLEJ: Comprehensive Benchmark for Polish Language Understanding", ACL 2020. Problem można ująć jako klasyfikację albo regresję. Pomyłka o jedną gwiazdkę jest mniej poważna niż o cztery, a metryka powinna to uwzględniać (benchmark KLEJ używa ważonego średniego błędu bezwzględnego).
 
 Typ nazwy własnej w zdaniu (NKJP-NER z benchmarku KLEJ). Plik `allegro/klej-nkjp-ner`: 15 794 zdania treningowe, 1 941 walidacyjnych i 2 058 testowych. Każde zdanie zawiera nazwy własne jednego typu albo żadnej, a zadanie polega na wskazaniu typu (osoba, miejsce, organizacja, obiekt geograficzny, czas, brak). Licencja według strony KLEJ: GNU GPL v3. Źródło: Narodowy Korpus Języka Polskiego (Przepiórkowski i in., PWN 2012). Rozkład klas w teście różni się od treningowego, co jest dobrym materiałem do wymagania 12.
 
