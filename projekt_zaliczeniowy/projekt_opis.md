@@ -53,11 +53,21 @@ Zbiory z listy są dostępne publicznie jako pliki CSV albo Parquet na Hugging F
 
 ### Obrazy
 
-Użytkowanie terenu ze zdjęć satelitarnych (EuroSAT). Zdjęcia Sentinel-2 w barwach RGB, 64 na 64 piksele, 10 klas (pola uprawne, las, autostrada, rzeka, zabudowa i inne). Plik `timm/eurosat-rgb`: 16 200 obrazów treningowych, 5 400 walidacyjnych i 5 400 testowych. Licencja MIT. Źródło: Helber i in., "EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification", 2019. Małe obrazy pozwalają trenować sieci od zera w rozsądnym czasie, a modele pretrenowane wymagają przeskalowania wejścia.
+> [!WARNING]
+> **ZAREZERWOWANE**
+>
+> **Użytkowanie terenu ze zdjęć satelitarnych (EuroSAT).**
+
+Zdjęcia Sentinel-2 w barwach RGB, 64 na 64 piksele, 10 klas (pola uprawne, las, autostrada, rzeka, zabudowa i inne). Plik `timm/eurosat-rgb`: 16 200 obrazów treningowych, 5 400 walidacyjnych i 5 400 testowych. Licencja MIT. Źródło: Helber i in., "EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification", 2019. Małe obrazy pozwalają trenować sieci od zera w rozsądnym czasie, a modele pretrenowane wymagają przeskalowania wejścia.
 
 Choroby liści fasoli (Beans). Zdjęcia liści z Ugandy w trzech klasach: zdrowe, plamistość kątowa i rdza. Plik `AI-Lab-Makerere/beans`: 1 034 obrazy treningowe, 133 walidacyjne i 128 testowe, klasy prawie równoliczne. Licencja MIT. Zbiór jest mały, więc transfer learning jest tu koniecznością, a zbiór testowy tak mały, że różnica jednego obrazu to prawie punkt procentowy. Wymaganie 11 ma tu szczególne znaczenie.
 
-Zapalenie płuc na zdjęciach rentgenowskich klatki piersiowej. Plik `hf-vision/chest-xray-pneumonia`: 5 216 obrazów treningowych (1 341 bez zmian, 3 875 z zapaleniem płuc), 16 walidacyjnych i 624 testowe. Licencja CC BY 4.0. Źródło: Kermany, Zhang, Goldbaum, "Labeled Optical Coherence Tomography (OCT) and Chest X-Ray Images for Classification", Mendeley Data, 2018. Walidację trzeba wydzielić z części treningowej, bo 16 obrazów to za mało. Wersja na Hugging Face nie zawiera identyfikatorów pacjentów, więc nie da się wykluczyć, że zdjęcia tej samej osoby trafią do treningu i walidacji. Trzeba to opisać jako ograniczenie. Model z tego projektu nie jest narzędziem diagnostycznym i notatka z wymagania 14 musi to mówić.
+> [!WARNING]
+> **ZAREZERWOWANE**
+>
+> **Zapalenie płuc na zdjęciach rentgenowskich klatki piersiowej.**
+
+Plik `hf-vision/chest-xray-pneumonia`: 5 216 obrazów treningowych (1 341 bez zmian, 3 875 z zapaleniem płuc), 16 walidacyjnych i 624 testowe. Licencja CC BY 4.0. Źródło: Kermany, Zhang, Goldbaum, "Labeled Optical Coherence Tomography (OCT) and Chest X-Ray Images for Classification", Mendeley Data, 2018. Walidację trzeba wydzielić z części treningowej, bo 16 obrazów to za mało. Wersja na Hugging Face nie zawiera identyfikatorów pacjentów, więc nie da się wykluczyć, że zdjęcia tej samej osoby trafią do treningu i walidacji. Trzeba to opisać jako ograniczenie. Model z tego projektu nie jest narzędziem diagnostycznym i notatka z wymagania 14 musi to mówić.
 
 ### Tekst po polsku
 
